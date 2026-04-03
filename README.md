@@ -319,7 +319,3 @@ For issues and questions:
 - No naming conflicts
 
 ---
-
-**Built with passion for merchant support teams**
-#   t i c k e t - m a n a g e m e n t  
- 
