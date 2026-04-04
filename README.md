@@ -218,7 +218,7 @@ Frontend will run on `http://localhost:5173`
 5. Update ticket status through the modal
 6. Check dashboard statistics
 
-## 🔒 Security Features
+## Security Features
 
 - Passwords hashed with bcryptjs (salt rounds: 10)
 - JWT authentication with 7-day expiration
@@ -275,7 +275,7 @@ This creates a `dist` folder ready for deployment.
 - Avoid console.logs in production
 - Use environment variables for configuration
 
-## 🤝 Contributing
+## Contributing
 
 1. Create a feature branch
 2. Make your changes
@@ -286,7 +286,7 @@ This creates a `dist` folder ready for deployment.
 
 MIT License - feel free to use this project for learning and commercial purposes.
 
-## 📞 Support
+##  Support
 
 For issues and questions:
 1. Check the error message carefully
