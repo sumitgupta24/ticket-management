@@ -1,9 +1,7 @@
 const Ticket = require('../models/ticket.model');
 const sendResponse = require('../utils/response');
 
-// @route   POST /api/tickets
-// @desc    Create a new ticket
-// @access  Private
+
 exports.createTicket = async (req, res, next) => {
   try {
     const { subject, message, priority } = req.body;
@@ -31,9 +29,6 @@ exports.createTicket = async (req, res, next) => {
   }
 };
 
-// @route   GET /api/tickets
-// @desc    Get all tickets of logged-in user with pagination and sorting
-// @access  Private
 exports.getTickets = async (req, res, next) => {
   try {
     const { page = 1, limit = 10, status, priority, search } = req.query;
@@ -71,9 +66,7 @@ exports.getTickets = async (req, res, next) => {
   }
 };
 
-// @route   GET /api/tickets/:id
-// @desc    Get a single ticket
-// @access  Private
+
 exports.getTicketById = async (req, res, next) => {
   try {
     const { id } = req.params;
@@ -94,9 +87,7 @@ exports.getTicketById = async (req, res, next) => {
   }
 };
 
-// @route   PATCH /api/tickets/:id
-// @desc    Update ticket status
-// @access  Private
+
 exports.updateTicket = async (req, res, next) => {
   try {
     const { id } = req.params;
@@ -128,9 +119,7 @@ exports.updateTicket = async (req, res, next) => {
   }
 };
 
-// @route   GET /api/tickets/stats/summary
-// @desc    Get ticket statistics
-// @access  Private
+
 exports.getStats = async (req, res, next) => {
   try {
     const userId = req.user._id;

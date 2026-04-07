@@ -3,9 +3,6 @@ const jwt = require('jsonwebtoken');
 const sendResponse = require('../utils/response');
 const User = require('../models/user.model');
 
-// @route   POST /api/auth/signup
-// @desc    Register a new user
-// @access  Public
 exports.signup = async (req, res, next) => {
   try {
     const { name, email, password, confirmPassword } = req.body;
@@ -47,9 +44,7 @@ exports.signup = async (req, res, next) => {
   }
 };
 
-// @route   POST /api/auth/login
-// @desc    Login user
-// @access  Public
+
 exports.login = async (req, res, next) => {
   try {
     const { email, password } = req.body;
