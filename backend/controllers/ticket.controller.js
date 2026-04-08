@@ -7,7 +7,7 @@ exports.createTicket = async (req, res, next) => {
     const { subject, message, priority } = req.body;
     const userId = req.user._id;
 
-    // Validation
+  
     if (!subject || !message) {
       return sendResponse(res, 400, false, 'Subject and message are required');
     }
@@ -34,7 +34,7 @@ exports.getTickets = async (req, res, next) => {
     const { page = 1, limit = 10, status, priority, search } = req.query;
     const userId = req.user._id;
 
-    // Build filter
+
     const filter = { userId };
     if (status) filter.status = status;
     if (priority) filter.priority = priority;
@@ -42,7 +42,6 @@ exports.getTickets = async (req, res, next) => {
       filter.subject = { $regex: search, $options: 'i' };
     }
 
-    // Pagination
     const skip = (page - 1) * limit;
 
     const tickets = await Ticket.find(filter)
@@ -94,7 +93,6 @@ exports.updateTicket = async (req, res, next) => {
     const { status } = req.body;
     const userId = req.user._id;
 
-    // Validation
     if (!status) {
       return sendResponse(res, 400, false, 'Status is required');
     }
